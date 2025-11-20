@@ -1,0 +1,82 @@
+
+# 2025-11-20 18:54:31.486897
++Code the following app
++```
++Idea: A very simple web tool for testing manual strategies on historical data without complex coding.
++User goal: Validate a strategy idea before trading it live.
++Core features (MVP):
++
++* Loading historical data via API (OHLCV).
++* A set of standard strategies:
++
++two EMA crossover,
++RSI overbought/oversold,
++breakout of high/low.
++
++
++* User-adjustable parameters (EMA periods, RSI thresholds, etc.).
++* Results:
++
++PnL in percentage,
++maximum drawdown,
++number of trades,
++win rate.
++
++
++
++Development plan:
++
++1. Build a backend module to load historical candles.
++2. Implement a simple backtest “engine” (candle-by-candle pass + entry/exit logic).
++3. Add several built-in strategies with parameters.
++4. UI:
++
++strategy and parameter selection form;
++results table + simple equity curve chart.
++
++
++5. Cache historical data to reduce load on the API.
++```
++
++Generate an app logo and update the app metadata title and description.
+
+# 2025-11-20 18:54:31.488426
++Code the following app
++```
++Idea: A very simple web tool for testing manual strategies on historical data without complex coding.
++User goal: Validate a strategy idea before trading it live.
++Core features (MVP):
++
++* Loading historical data via API (OHLCV).
++* A set of standard strategies:
++
++two EMA crossover,
++RSI overbought/oversold,
++breakout of high/low.
++
++
++* User-adjustable parameters (EMA periods, RSI thresholds, etc.).
++* Results:
++
++PnL in percentage,
++maximum drawdown,
++number of trades,
++win rate.
++
++
++
++Development plan:
++
++1. Build a backend module to load historical candles.
++2. Implement a simple backtest “engine” (candle-by-candle pass + entry/exit logic).
++3. Add several built-in strategies with parameters.
++4. UI:
++
++strategy and parameter selection form;
++results table + simple equity curve chart.
++
++
++5. Cache historical data to reduce load on the API.
++```
++
++Generate an app logo and update the app metadata title and description.
